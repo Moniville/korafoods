@@ -27,15 +27,15 @@ import {
   INITIAL_PRODUCTS,
   INITIAL_SETTINGS,
   INITIAL_TESTIMONIALS,
-} from '../data/seedData';
-import { getSupabaseAdminClient } from '../lib/supabaseAdmin';
-import { calculateDepositBreakdownKobo } from '../../src/utils/currency';
+} from '../data/seedData.js';
+import { getSupabaseAdminClient } from '../lib/supabaseAdmin.js';
+import { calculateDepositBreakdownKobo } from '../../src/utils/currency.js';
 import {
   isValidEnquiryTransition,
   isValidOrderTransition,
   validateAndComputeOrderPricing,
   type OrderPricingInput,
-} from '../utils/pricing';
+} from '../utils/pricing.js';
 
 interface StoreState {
   adminCredentialHash: string | null;

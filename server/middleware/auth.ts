@@ -1,7 +1,7 @@
 import crypto from 'node:crypto';
 import type { NextFunction, Request, Response } from 'express';
-import { getSupabaseAdminClient } from '../lib/supabaseAdmin';
-import { KoraStore } from '../services/store';
+import { getSupabaseAdminClient } from '../lib/supabaseAdmin.js';
+import { KoraStore } from '../services/store.js';
 
 // Ephemeral fallback session secret when ADMIN_SESSION_SECRET env var is unset
 const EPHEMERAL_SESSION_SECRET = crypto.randomBytes(32).toString('hex');

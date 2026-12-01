@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import express from 'express';
 import { createServer as createViteServer } from 'vite';
-import { app } from './server/app';
+import { app } from './server/app.js';
 
 async function startServer() {
   const port = Number(process.env.PORT) || 3000;

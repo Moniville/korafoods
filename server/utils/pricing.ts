@@ -7,7 +7,7 @@ import type {
   PaymentArrangement,
   Product,
 } from '../../src/types/domain';
-import { calculateDepositBreakdownKobo, calculateLineTotalKobo } from '../../src/utils/currency';
+import { calculateDepositBreakdownKobo, calculateLineTotalKobo } from '../../src/utils/currency.js';
 
 export interface ValidatedOrderLine {
   productId: string;

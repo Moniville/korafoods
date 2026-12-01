@@ -14,9 +14,9 @@ import {
   verifyAdminPasscode,
   verifyAdminRecoveryCode,
   type AuthenticatedRequest,
-} from '../middleware/auth';
-import { getSupabaseAdminClient } from '../lib/supabaseAdmin';
-import { KoraStore } from '../services/store';
+} from '../middleware/auth.js';
+import { getSupabaseAdminClient } from '../lib/supabaseAdmin.js';
+import { KoraStore } from '../services/store.js';
 import {
   adminPaymentActionSchema,
   businessSettingsUpdateSchema,
@@ -29,7 +29,7 @@ import {
   productUpsertSchema,
   quotationUpsertSchema,
   simulatePaymentSchema,
-} from '../validators/schemas';
+} from '../validators/schemas.js';
 
 export const apiRouter = express.Router();
 
