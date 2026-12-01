@@ -64,12 +64,12 @@ Run the SQL files in your Supabase SQL Editor in order:
 
 ## Deployment
 
-The application is at the repository root, so select the repository root as the
-Vercel Root Directory. The app includes an Express API as well as a Vite
-frontend; make sure the Vercel deployment handles the API, not just the static
-frontend. Configure Supabase and the server-side environment variables in
-Vercel. The local JSON store is for development only and is not durable on
-serverless deployments.
+The application is at the repository root, so use the repository root as the
+Vercel Root Directory. `vercel.json` builds the Vite frontend, routes client
+pages to the SPA entry point, and serves `/api/*` through the Express function
+in `api/[...path].ts`. Configure Supabase and the server-side environment
+variables in Vercel. The local JSON store is for development only and is not
+durable on serverless deployments.
 
 ---
 
