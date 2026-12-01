@@ -1,4 +1,4 @@
-# KORA — Restaurant Ordering & Catering Management Platform
+# KORA | Restaurant Ordering & Catering Management Platform
 
 **Tagline:** *A taste of Africa. A place for everyone.*  
 **Supporting Message:** *Good food brings us together.*  
