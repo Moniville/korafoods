@@ -1,0 +1,1317 @@
+KORA — Restaurant & Catering Website
+Product Requirements Document (PRD)
+Version: 0.1
+Project status: Initial product definition
+Business location: Port Harcourt, Rivers State, Nigeria
+Product type: Interactive restaurant and catering web application
+________________________________________
+1. Product Overview
+KORA is a contemporary African restaurant and catering brand based in Port Harcourt, Nigeria.
+The platform will provide customers with an engaging way to discover African dishes, explore the menu, place food orders, and request catering services for events and special occasions.
+The website will combine a customer-facing restaurant experience with an administrative dashboard for managing meals, orders, catering enquiries, and other business activities.
+The initial implementation will be a fully interactive prototype. It will simulate ordering, checkout, payment and administrative operations without connecting to an actual restaurant, payment processor, kitchen, or delivery service.
+2. Brand Identity
+Brand name: KORA
+Primary tagline: A taste of Africa. A place for everyone.
+Supporting message: Good food brings us together.
+Brand personality:
+•	Warm and welcoming.
+•	Contemporary and culturally expressive.
+•	Accessible and inclusive.
+•	Quality-conscious.
+•	Professional without feeling intimidating.
+Visual direction:
+•	Deep Forest Green: #243B30
+•	Warm Terracotta: #D18B50
+•	Soft Cream: #F3EBDD
+•	Charcoal: #292722
+•	Muted Gold: #B9A16A
+Use refined editorial typography, contemporary African food photography, warm lighting, attractive food presentation and subtle motion.
+Avoid generic restaurant templates and stereotypical African visual elements.
+3. Product Goals
+The website should:
+1.	Establish a credible and memorable online presence for KORA.
+2.	Allow customers to discover and order food conveniently.
+3.	Provide a dedicated platform for catering enquiries.
+4.	Make the ordering and checkout experience straightforward.
+5.	Give administrators control over restaurant content and operations.
+6.	Demonstrate a realistic end-to-end restaurant ordering workflow.
+7.	Be designed to support future expansion into other Nigerian cities.
+4. Target Users
+A. Everyday customers
+People looking for African meals for themselves, friends, families or colleagues.
+B. Event organisers
+People planning weddings, birthdays, celebrations and private gatherings.
+C. Corporate customers
+Companies and organisations looking for office meals, meetings, conferences and corporate catering.
+D. Administrators
+People responsible for managing KORA's website, menu, orders, catering requests and business information.
+5. Website Structure
+Public-facing pages
+1. Homepage
+•	Hero section with a compelling food image and headline.
+•	Primary calls to action: Explore Menu and Book Catering.
+•	Featured meals.
+•	Popular food categories.
+•	Short brand introduction.
+•	Catering services preview.
+•	Customer testimonials.
+•	Contact and location information.
+•	Newsletter or promotional subscription section (optional).
+2. Menu
+•	Browse all available meals.
+•	Filter by categories.
+•	Search meals.
+•	Sort by price or popularity.
+•	Display food images, descriptions and prices.
+•	Show availability.
+•	Highlight popular and recommended meals.
+3. Food Details
+•	Larger food image.
+•	Meal name and description.
+•	Price.
+•	Portion or serving options where applicable.
+•	Quantity selection.
+•	Optional add-ons.
+•	Add to cart.
+4. Cart
+•	List selected meals.
+•	Adjust quantities.
+•	Remove items.
+•	Display subtotal.
+•	Display applicable delivery fee.
+•	Display total.
+•	Continue shopping or proceed to checkout.
+5. Checkout
+•	Customer name.
+•	Phone number.
+•	Email address (optional).
+•	Delivery or pickup selection.
+•	Delivery address and relevant instructions.
+•	Preferred delivery time.
+•	Order summary.
+•	Payment selection.
+•	Place order action.
+6. Catering
+•	Catering introduction.
+•	Types of events served.
+•	Corporate catering.
+•	Weddings and celebrations.
+•	Private dining.
+•	Catering packages or sample menus.
+•	Gallery.
+•	Catering enquiry call to action.
+7. Catering Enquiry
+•	Customer name.
+•	Phone number and email.
+•	Event type.
+•	Event date.
+•	Event location.
+•	Estimated number of guests.
+•	Food preferences.
+•	Budget range (optional).
+•	Additional requirements.
+•	Submit enquiry.
+8. About KORA
+•	Brand story.
+•	Food philosophy.
+•	Commitment to hospitality.
+•	Our approach to African cuisine.
+9. Contact
+•	Contact information.
+•	WhatsApp contact.
+•	Location in Port Harcourt.
+•	Opening hours.
+•	Contact form.
+•	Social media links.
+10. Order Status
+•	Order reference.
+•	Current order status.
+•	Order summary.
+•	Payment status.
+•	Estimated delivery information (simulated).
+________________________________________
+6. Ordering and Cart Functionality
+The ordering system is a central feature.
+Customers should be able to:
+•	Browse meals and categories.
+•	View individual meal details.
+•	Add meals to their cart.
+•	Change quantities.
+•	Remove meals.
+•	Add optional extras where supported.
+•	See updated totals automatically.
+•	Retain their cart while navigating the website.
+•	Proceed to checkout.
+Order status lifecycle
+An order should move through the following statuses:
+1.	Pending confirmation.
+2.	Confirmed.
+3.	Preparing.
+4.	Ready for pickup / Out for delivery.
+5.	Delivered / Completed.
+Administrators should be able to update the status.
+The customer should be able to see the latest status on their order page.
+7. Payment Functionality
+The prototype should demonstrate multiple payment scenarios without processing real money.
+Proposed payment options:
+•	Full payment.
+•	Partial upfront payment with the remaining balance payable upon delivery.
+•	Full payment upon delivery.
+The partial payment amount or deposit percentage should be configurable.
+Simulated payment experience
+•	Customer selects a payment option.
+•	The checkout displays the payment breakdown.
+•	A simulated payment action is presented where applicable.
+•	Payment can be marked successful or failed in the test environment.
+•	Successful payment updates the order's payment status.
+•	The order confirmation displays the outstanding balance where applicable.
+Payment statuses:
+•	Unpaid.
+•	Partially paid.
+•	Paid.
+•	Failed.
+•	Refunded (administrative simulation only).
+No real card numbers, bank credentials or sensitive payment information should be collected.
+8. WhatsApp Integration
+WhatsApp should complement the website ordering process.
+Possible uses:
+•	Contact customer support.
+•	Ask questions about meals.
+•	Discuss catering requirements.
+•	Follow up on an order.
+•	Share an order summary with KORA.
+The website should retain its own cart, checkout and order records. WhatsApp should not be the only way to place an order.
+For the prototype, use a configurable demonstration contact number rather than inventing a real business number.
+9. Customer Account Functionality
+For the initial prototype, customers should be able to complete checkout as guests.
+Optional account functionality may include:
+•	Customer registration and login.
+•	View previous orders.
+•	View order details.
+•	Save delivery addresses.
+•	Manage basic profile information.
+Guest checkout should not be blocked by mandatory registration.
+10. Admin Dashboard
+The admin dashboard is an important part of this project.
+It should have a separate, secure administrative interface.
+Dashboard overview
+Display:
+•	Total orders.
+•	Pending orders.
+•	Completed orders.
+•	Revenue from simulated transactions.
+•	Outstanding balances.
+•	Catering enquiries.
+•	Popular meals.
+Menu management
+Administrators should be able to:
+•	Add meals.
+•	Edit meals.
+•	Delete or archive meals.
+•	Upload or change meal images.
+•	Assign categories.
+•	Set prices.
+•	Manage descriptions.
+•	Mark meals as available or unavailable.
+•	Manage add-ons and portion options.
+Order management
+Administrators should be able to:
+•	View all orders.
+•	Search and filter orders.
+•	Open individual order details.
+•	View customer information.
+•	View payment information.
+•	Update order status.
+•	Cancel orders.
+•	View outstanding balances.
+Catering management
+Administrators should be able to:
+•	View submitted enquiries.
+•	View event details.
+•	Update enquiry status.
+•	Add internal notes.
+•	Record proposed quotations.
+•	Mark enquiries as contacted, quoted, accepted or declined.
+Content management
+Administrators should be able to:
+•	Update homepage featured meals.
+•	Manage testimonials.
+•	Update contact information.
+•	Manage opening hours.
+•	Edit selected website content.
+Settings
+•	Restaurant information.
+•	Delivery settings.
+•	Delivery fees.
+•	Minimum order amount.
+•	Payment configuration for the prototype.
+•	WhatsApp contact configuration.
+________________________________________
+11. User Roles
+Initial roles:
+Customer
+•	Browse menu.
+•	Manage cart.
+•	Place orders.
+•	View order status.
+•	Submit catering enquiries.
+Administrator
+•	Manage menu.
+•	Manage orders.
+•	Manage catering enquiries.
+•	Manage website content.
+•	Manage business settings.
+A future version may introduce kitchen staff, delivery personnel and customer support roles.
+________________________________________
+12. Non-Functional Requirements
+Performance
+•	Fast page loading.
+•	Optimised food images.
+•	Minimal unnecessary animations.
+•	Efficient rendering of menu and dashboard data.
+Responsiveness
+The website must work properly on:
+•	Mobile phones.
+•	Tablets.
+•	Laptops.
+•	Desktop screens.
+Mobile experience is particularly important.
+Accessibility
+•	Readable typography.
+•	Sufficient colour contrast.
+•	Keyboard-accessible controls.
+•	Descriptive image alternatives.
+•	Clear form labels and validation messages.
+Security
+•	Protected administrative routes.
+•	Role-based access control.
+•	Validated form submissions.
+•	Secure handling of customer information.
+•	No real payment credentials stored.
+Reliability
+•	Clear loading, success and error states.
+•	Meaningful empty states.
+•	Confirmation before destructive administrative actions.
+•	Persistent prototype data where appropriate.
+________________________________________
+13. Suggested Technical Architecture
+The technology stack can be finalised separately, but the application should support:
+•	Responsive frontend.
+•	Reusable components.
+•	Database-backed menu and order data.
+•	Authentication for administrators.
+•	Customer and administrative interfaces.
+•	Simulated payment service.
+•	Order and catering enquiry management.
+A possible implementation stack:
+•	React + TypeScript.
+•	Tailwind CSS.
+•	Supabase for database and authentication.
+•	Local or hosted image storage.
+•	Simulated payment service.
+•	WhatsApp click-to-chat integration.
+The prototype should be architected so that a real payment gateway and real restaurant operations can be integrated later.
+________________________________________
+14. MVP Scope
+The first release should prioritise the following:
+1.	Homepage and public website.
+2.	Interactive menu.
+3.	Food details.
+4.	Working cart.
+5.	Checkout.
+6.	Simulated payment options.
+7.	Order confirmation and order status.
+8.	Catering page and enquiry form.
+9.	Admin dashboard.
+10.	Menu management.
+11.	Order management.
+12.	Catering enquiry management.
+13.	Responsive layouts.
+14.	WhatsApp contact integration.
+Features such as customer accounts, advanced analytics, loyalty programmes, live delivery tracking and real payment processing can be introduced in later phases.
+________________________________________
+15. Out of Scope for Initial Prototype
+The initial build will not:
+•	Process actual payments.
+•	Dispatch real delivery personnel.
+•	Connect to a live kitchen.
+•	Automatically calculate real-time delivery routes.
+•	Guarantee real food availability.
+•	Send actual operational order notifications.
+•	Operate a real customer loyalty programme.
+These may become future integrations.
+________________________________________
+16. Success Criteria
+The prototype will be considered successful when:
+•	A customer can navigate from the homepage to the menu.
+•	A customer can select meals and manage a cart.
+•	Cart totals update correctly.
+•	A customer can complete checkout.
+•	Different simulated payment scenarios work correctly.
+•	Orders are saved and visible in the admin dashboard.
+•	Administrators can update order statuses.
+•	Catering enquiries can be submitted and managed.
+•	Menu items can be created, edited and updated.
+•	The interface works across mobile and desktop.
+•	The website feels like a coherent, commercially credible restaurant brand.
+________________________________________
+End of PRD Draft v0.1
+
+ 
+KORA — PRD ADDENDUM
+Product Rules, User Journeys, Data Structure & Implementation Requirements
+Document: KORA Restaurant & Catering Website
+Version: 0.2
+Purpose: Complete the product requirements before UI design and development.
+________________________________________
+17. Menu Structure and Initial Product Catalogue
+KORA will primarily focus on Nigerian cuisine, complemented by selected West African and broader African dishes.
+The menu should be organised into the following categories:
+1.	Rice & Grains
+2.	Soups & Swallows
+3.	Grills & Proteins
+4.	Small Chops & Starters
+5.	Local Favourites
+6.	African Specials
+7.	Desserts & Treats
+8.	Drinks
+Initial demonstration dishes
+Category	Sample dishes
+Rice & Grains	KORA Signature Jollof, Nigerian Fried Rice, Coconut Rice, Ofada Rice
+Soups & Swallows	Egusi, Afang, Ogbono, Oha
+Grills & Proteins	Grilled Chicken, Beef Suya, Grilled Tilapia, Catfish Pepper Soup
+Small Chops	Puff-puff, Samosa, Spring Rolls, Peppered Gizzard
+Local Favourites	Yam Porridge, Beans & Plantain, Yam & Egg Sauce
+African Specials	Ghanaian Waakye, Senegalese-style Jollof, East African Pilau
+Desserts	Chin Chin, Fruit Parfait
+Drinks	Zobo, Kunu, Tiger Nut Milk, Fresh Juice
+The initial demonstration catalogue should contain approximately 20–25 dishes.
+Signature selections
+KORA should feature a few signature meal combinations:
+•	KORA Signature Bowl: Jollof rice, grilled chicken, plantain and house sauce.
+•	The Heritage Plate: Ofada rice, ayamase sauce and assorted meat.
+•	Coastal Delight: Seafood rice with grilled fish.
+•	The African Table: A rotating selection of African dishes for sharing.
+These products should be highlighted separately from ordinary menu items.
+Portion and serving options
+The menu system should support configurable portion options.
+Suggested options:
+•	Regular: Single serving.
+•	Large: Larger individual serving.
+•	Family Pack: Approximately 3–4 servings.
+•	Party Tray: Approximately 8–10 servings.
+Additional options may include:
+•	Single, half or whole chicken.
+•	Small or large soup containers.
+•	Single or double swallow portions.
+•	6-piece, 12-piece or 24-piece small chops.
+•	35cl, 50cl and 1-litre drink sizes.
+Each option should have its own configurable price.
+Not all portion options will apply to every dish.
+Administrators should be able to create, edit, activate or deactivate portion options for individual menu items.
+________________________________________
+18. Catering Packages
+KORA will offer four primary catering services.
+18.1 Corporate Catering
+For office meetings, conferences, business gatherings and corporate events.
+Possible inclusions:
+•	Individually packaged meals.
+•	Rice and protein selections.
+•	Small chops.
+•	Drinks.
+•	Optional branded packaging.
+18.2 Celebration Catering
+For birthdays, anniversaries, family gatherings and social events.
+Possible inclusions:
+•	Buffet or individually packaged meals.
+•	Traditional dishes.
+•	Rice and protein selections.
+•	Small chops.
+•	Drinks.
+•	Optional serving staff.
+18.3 Wedding & Large Event Catering
+For weddings, traditional ceremonies and large celebrations.
+Possible inclusions:
+•	Customised menus.
+•	Multiple food options.
+•	Assorted proteins.
+•	Small chops and desserts.
+•	Drinks.
+•	Buffet arrangements and serving staff.
+18.4 Private Dining
+For intimate gatherings, private dinners and special occasions.
+Possible inclusions:
+•	Customised meal selections.
+•	Curated food presentation.
+•	Multiple-course options.
+•	Optional private chef or serving arrangements.
+Guest-count tiers
+The website should present three indicative guest-count ranges:
+•	Intimate: 10–25 guests.
+•	Gathering: 26–75 guests.
+•	Grand Event: 76–150+ guests.
+These are enquiry categories and do not guarantee actual service capacity.
+Catering enquiry workflow
+1.	Customer selects a catering service.
+2.	Customer provides event details.
+3.	Customer selects an estimated guest count.
+4.	Customer chooses preferred meals or requests a custom menu.
+5.	Customer provides event location and budget range.
+6.	Customer submits the enquiry.
+7.	Administrator receives and reviews the enquiry.
+8.	Administrator prepares a quotation.
+9.	Customer can accept, decline or request changes to the quotation.
+The initial prototype should simulate this process.
+Catering enquiries must be managed separately from ordinary restaurant orders.
+________________________________________
+19. Business and Ordering Rules
+19.1 Restaurant location
+KORA's initial operating location is Port Harcourt, Rivers State, Nigeria.
+The system should be designed so that additional branches or delivery locations can be introduced in the future.
+The initial prototype should use configurable demonstration addresses rather than implying that a real restaurant location has been established.
+19.2 Delivery and pickup
+The ordering system should support:
+Delivery
+•	Customer provides a delivery address.
+•	Customer provides additional delivery instructions.
+•	Delivery fee is displayed before order confirmation.
+•	Delivery location is associated with the order.
+Pickup
+•	Customer selects pickup.
+•	Customer receives pickup instructions.
+•	Delivery fee is excluded.
+For the initial prototype, delivery fees should be configurable by the administrator or represented by simple demonstration zones.
+The system should not claim to calculate real-time delivery distances.
+19.3 Order scheduling
+Customers should be able to select:
+•	As soon as possible.
+•	A later available time.
+Scheduled orders should be subject to configurable ordering hours and minimum preparation times.
+19.4 Minimum order
+The platform should support an optional minimum order amount.
+The administrator should be able to configure this amount.
+19.5 Currency
+All displayed prices should use Nigerian Naira (₦).
+Price formatting should be consistent throughout the website.
+19.6 Business hours
+Opening hours should be configurable through the admin dashboard.
+If the restaurant is marked as closed, customers should see an appropriate message and be prevented from placing orders for unavailable times.
+________________________________________
+20. Payment and Checkout Rules
+The system should support three customer payment arrangements:
+1.	Full payment before delivery.
+2.	Partial upfront payment with the balance payable upon delivery.
+3.	Full payment upon delivery.
+Partial payment configuration
+For the prototype, the recommended default is a configurable percentage deposit.
+Suggested demonstration default: 50%.
+The administrator should be able to adjust the percentage.
+The customer must see:
+•	Order subtotal.
+•	Delivery fee.
+•	Total amount.
+•	Amount due upfront.
+•	Outstanding balance.
+•	Selected payment method.
+Payment calculations
+For partial payments:
+Deposit = Total order amount × Deposit percentage.
+Outstanding balance = Total order amount − Deposit.
+All calculations should be performed accurately using integer currency units where possible to avoid rounding errors.
+Payment simulation
+The prototype should support:
+•	Simulated successful payment.
+•	Simulated failed payment.
+•	Simulated pending payment.
+A simulated transaction should generate a unique reference.
+The payment record should be linked to the associated order.
+No real payment should be collected.
+Payment restrictions
+The application must clearly identify all transactions as simulated.
+Do not request or store actual card information, bank passwords, PINs or OTPs.
+________________________________________
+21. Customer User Journeys
+Journey A: Ordering a meal
+1.	Customer visits KORA's homepage.
+2.	Customer selects Explore Menu.
+3.	Customer browses or searches for a dish.
+4.	Customer opens the food details page.
+5.	Customer selects a portion and optional add-ons.
+6.	Customer adds the item to the cart.
+7.	Customer continues shopping or opens the cart.
+8.	Customer reviews the order.
+9.	Customer proceeds to checkout.
+10.	Customer enters contact and fulfilment details.
+11.	Customer chooses a payment option.
+12.	Customer confirms the order.
+13.	The system creates an order reference.
+14.	Customer receives an order confirmation.
+15.	Customer can view the order status.
+Journey B: Catering enquiry
+1.	Customer visits the Catering page.
+2.	Customer explores catering services.
+3.	Customer selects a package or requests a custom service.
+4.	Customer enters event details.
+5.	Customer selects guest count.
+6.	Customer chooses preferred food options.
+7.	Customer submits the enquiry.
+8.	The system creates an enquiry reference.
+9.	The enquiry appears in the admin dashboard.
+10.	Administrator reviews and prepares a quotation.
+11.	Customer can respond to the proposed quotation.
+Journey C: Checking an order
+1.	Customer opens the order status page.
+2.	Customer provides their order reference.
+3.	The system retrieves the order.
+4.	The system displays order details, payment information and current status.
+The prototype should avoid exposing another customer's order through guessable order IDs. Use an appropriate verification mechanism for customer order lookup.
+________________________________________
+22. Administrative User Journeys
+Journey A: Managing a menu item
+1.	Administrator logs in.
+2.	Administrator opens Menu Management.
+3.	Administrator selects Add New Meal.
+4.	Administrator enters meal information.
+5.	Administrator uploads an image.
+6.	Administrator selects a category.
+7.	Administrator configures portions and prices.
+8.	Administrator sets availability.
+9.	Administrator saves the item.
+10.	The item becomes available on the public menu.
+Journey B: Processing an order
+1.	Administrator opens Orders.
+2.	Administrator reviews pending orders.
+3.	Administrator opens an order.
+4.	Administrator reviews customer information and items.
+5.	Administrator verifies the simulated payment status.
+6.	Administrator confirms the order.
+7.	Administrator updates the preparation status.
+8.	Administrator updates the order to ready for pickup or out for delivery.
+9.	Administrator marks the order as completed.
+Journey C: Processing a catering enquiry
+1.	Administrator opens Catering Enquiries.
+2.	Administrator reviews new enquiries.
+3.	Administrator opens an enquiry.
+4.	Administrator reviews event details and food requirements.
+5.	Administrator adds internal notes.
+6.	Administrator creates a quotation.
+7.	Administrator updates the enquiry status.
+8.	Administrator records the customer's response.
+________________________________________
+23. Functional Requirements
+Customer-facing application
+The system must:
+•	Display all published menu items.
+•	Allow browsing by category.
+•	Support search and filtering.
+•	Display food details and images.
+•	Support portion selection.
+•	Support optional meal add-ons.
+•	Add and remove cart items.
+•	Update quantities.
+•	Calculate totals accurately.
+•	Support delivery and pickup.
+•	Support scheduled ordering.
+•	Validate checkout forms.
+•	Create order records.
+•	Generate unique order references.
+•	Display order confirmation.
+•	Display order status.
+•	Allow catering enquiry submission.
+•	Provide WhatsApp contact links.
+Admin application
+The system must:
+•	Authenticate administrators.
+•	Restrict protected routes.
+•	Display operational summary statistics.
+•	Support menu CRUD operations.
+•	Support category management.
+•	Support meal availability management.
+•	Support portion and price management.
+•	Display and filter orders.
+•	Display order details.
+•	Update order statuses.
+•	View payment records.
+•	View and manage catering enquiries.
+•	Prepare and manage quotations.
+•	Manage selected website content.
+•	Configure business hours and delivery settings.
+Shared application requirements
+•	Consistent navigation.
+•	Responsive layout.
+•	Loading indicators.
+•	Error handling.
+•	Form validation.
+•	Empty states.
+•	Confirmation dialogs.
+•	Toast or inline feedback.
+•	Persistent data where appropriate.
+________________________________________
+24. Proposed Data Model
+The following entities should guide the database design.
+Users
+•	id
+•	full_name
+•	email
+•	phone
+•	role
+•	created_at
+Categories
+•	id
+•	name
+•	description
+•	image
+•	display_order
+•	is_active
+Products / Menu Items
+•	id
+•	category_id
+•	name
+•	slug
+•	description
+•	image
+•	base_price
+•	is_available
+•	is_featured
+•	preparation_time
+•	created_at
+•	updated_at
+Product Variants
+•	id
+•	product_id
+•	name
+•	price
+•	serving_description
+•	is_active
+Add-ons
+•	id
+•	name
+•	description
+•	additional_price
+•	is_active
+Orders
+•	id
+•	order_reference
+•	customer_name
+•	customer_email
+•	customer_phone
+•	fulfilment_type
+•	delivery_address
+•	delivery_instructions
+•	scheduled_for
+•	subtotal
+•	delivery_fee
+•	total
+•	amount_paid
+•	outstanding_balance
+•	payment_status
+•	order_status
+•	created_at
+Order Items
+•	id
+•	order_id
+•	product_id
+•	product_name_snapshot
+•	selected_variant
+•	quantity
+•	unit_price
+•	selected_addons
+•	line_total
+Order item snapshots should preserve the name and price at the time of purchase, even if the menu item changes later.
+Payments
+•	id
+•	order_id
+•	transaction_reference
+•	amount
+•	payment_method
+•	payment_status
+•	payment_type
+•	created_at
+Catering Enquiries
+•	id
+•	enquiry_reference
+•	customer_name
+•	customer_email
+•	customer_phone
+•	event_type
+•	event_date
+•	event_location
+•	guest_count
+•	preferred_menu
+•	budget_range
+•	additional_requirements
+•	enquiry_status
+•	internal_notes
+•	created_at
+Catering Quotations
+•	id
+•	enquiry_id
+•	quotation_reference
+•	proposed_amount
+•	quotation_description
+•	quotation_status
+•	valid_until
+•	created_at
+Business Settings
+•	id
+•	business_name
+•	contact_phone
+•	whatsapp_number
+•	email
+•	address
+•	opening_hours
+•	delivery_settings
+•	deposit_percentage
+•	minimum_order_amount
+The implementation may introduce additional entities where necessary.
+________________________________________
+25. Order and Enquiry Status Definitions
+Order statuses
+•	Pending: Order has been submitted but is awaiting confirmation.
+•	Confirmed: Order has been accepted.
+•	Preparing: Meal preparation is in progress.
+•	Ready for Pickup: Customer can collect the order.
+•	Out for Delivery: Order has been dispatched.
+•	Delivered: Customer has received the order.
+•	Completed: Order workflow has been closed.
+•	Cancelled: Order has been cancelled.
+Payment statuses
+•	Unpaid.
+•	Partially Paid.
+•	Paid.
+•	Failed.
+•	Refunded.
+Catering enquiry statuses
+•	New.
+•	Under Review.
+•	Contacted.
+•	Quotation Prepared.
+•	Quotation Sent.
+•	Accepted.
+•	Declined.
+•	Completed.
+Status transitions should be controlled to prevent inconsistent records.
+________________________________________
+26. Validation and Edge Cases
+The system should handle:
+•	Empty cart checkout attempts.
+•	Unavailable menu items already in a cart.
+•	Changed menu prices before checkout.
+•	Invalid or incomplete customer details.
+•	Missing delivery addresses.
+•	Invalid event dates.
+•	Scheduled orders outside opening hours.
+•	Failed simulated payments.
+•	Duplicate order submissions.
+•	Invalid quantities.
+•	Deleted or deactivated menu items.
+•	Insufficient catering enquiry information.
+•	Expired quotations.
+•	Cancelled orders with outstanding balances.
+The application should communicate errors clearly and provide a path to correct them.
+________________________________________
+27. UI/UX and Design Requirements
+The website should feel like a real, established African restaurant brand.
+Visual experience
+•	Contemporary editorial design.
+•	Strong food photography.
+•	Warm and welcoming atmosphere.
+•	Clear visual hierarchy.
+•	Consistent spacing.
+•	Refined typography.
+•	Intentional use of colour.
+•	Thoughtful transitions and animations.
+Homepage
+The homepage should create a strong first impression and clearly communicate the two primary services:
+1.	Order food.
+2.	Explore catering services.
+The hero section should prioritise the brand identity and a compelling food visual.
+Menu experience
+The menu should be visually attractive and easy to browse.
+Meal cards should include:
+•	Food image.
+•	Name.
+•	Short description.
+•	Price or starting price.
+•	Availability.
+•	Add-to-cart action.
+Checkout experience
+Checkout should be simple, clear and reassuring.
+Avoid unnecessary form fields and excessive steps.
+Admin experience
+The dashboard should prioritise clarity and operational usefulness.
+Use:
+•	Sidebar navigation.
+•	Summary cards.
+•	Data tables.
+•	Search and filters.
+•	Status indicators.
+•	Forms and dialogs.
+•	Clear actions.
+Avoid making the dashboard unnecessarily decorative.
+Responsive design
+Mobile-first implementation is required.
+All important customer journeys must work comfortably on smaller screens.
+________________________________________
+28. Acceptance Criteria
+The MVP is ready for review when:
+1.	The homepage communicates KORA's identity and services.
+2.	Customers can browse and search the menu.
+3.	Customers can view meal details.
+4.	Customers can select portions and add-ons.
+5.	Customers can manage a shopping cart.
+6.	Checkout calculates all amounts correctly.
+7.	Customers can choose delivery or pickup.
+8.	Customers can select full, partial or payment-on-delivery options.
+9.	Simulated payment outcomes update the payment record correctly.
+10.	Orders are saved and accessible to administrators.
+11.	Administrators can manage menu items.
+12.	Administrators can manage orders and statuses.
+13.	Customers can submit catering enquiries.
+14.	Administrators can process enquiries and quotations.
+15.	The website works on mobile, tablet and desktop.
+16.	Form errors, loading states and empty states are implemented.
+17.	Administrative pages are protected.
+18.	No real financial transactions are processed.
+________________________________________
+29. Future Enhancements
+The following features are potential future releases:
+•	Real payment gateway integration.
+•	Customer accounts and order history.
+•	Customer loyalty and rewards.
+•	Promo codes and discounts.
+•	Multiple restaurant branches.
+•	Location-specific menus.
+•	Delivery personnel dashboard.
+•	Live delivery tracking.
+•	Kitchen order management.
+•	Real-time order notifications.
+•	Inventory management.
+•	Advanced business analytics.
+•	Customer reviews and ratings.
+•	Subscription meal plans.
+•	Automated WhatsApp notifications.
+These features should not delay the initial MVP.
+________________________________________
+30. Product Design and Development Deliverables
+Before implementation, the project should produce:
+1.	Approved brand identity.
+2.	Finalised PRD.
+3.	Sitemap and information architecture.
+4.	Customer user-flow diagrams.
+5.	Admin user-flow diagrams.
+6.	UI design system.
+7.	Desktop and mobile UI designs.
+8.	Database schema.
+9.	Functional frontend.
+10.	Backend and database integration.
+11.	Simulated payment workflow.
+12.	Admin dashboard.
+13.	Responsive testing.
+14.	End-to-end acceptance testing.
+The project should be developed in clearly defined phases, with the customer ordering journey and administrative operations forming the core of the initial release.
+________________________________________
+End of PRD Addendum v0.2
+
+ 
+KORA — TECHNICAL ARCHITECTURE & IMPLEMENTATION SPECIFICATION
+Document: KORA Restaurant & Catering Platform
+Version: 0.3
+Purpose: Define the technical standards, software architecture, engineering practices and implementation requirements for the application.
+________________________________________
+31. Technology Stack
+The application should use the following technologies.
+Frontend
+•	React 19.
+•	TypeScript.
+•	Vite.
+•	Tailwind CSS.
+•	React Router.
+Backend
+•	Node.js server-side runtime.
+•	TypeScript for server-side application logic.
+•	Modular service and route architecture.
+Database and Backend Services
+•	Supabase.
+•	PostgreSQL.
+•	Supabase Authentication.
+•	Supabase Storage.
+•	PostgreSQL Row Level Security.
+Supporting Libraries
+•	TanStack Query for server-state management.
+•	Zustand for lightweight client-state management.
+•	React Hook Form for form handling.
+•	Zod for schema validation.
+•	Recharts for dashboard analytics.
+•	Lucide React for interface icons.
+•	date-fns for date manipulation.
+Testing
+•	Vitest.
+•	React Testing Library.
+•	Playwright.
+The implementation should use stable, mutually compatible package versions.
+Avoid unnecessary dependencies and duplicated libraries.
+________________________________________
+32. Architectural Approach
+Use a modular monolithic architecture.
+The application should be organised into distinct functional modules while remaining one cohesive application.
+Major modules:
+1.	Authentication.
+2.	Menu Management.
+3.	Shopping Cart.
+4.	Checkout.
+5.	Order Management.
+6.	Payment Simulation.
+7.	Catering Management.
+8.	Quotation Management.
+9.	Administration.
+10.	Business Configuration.
+Each module should have clear responsibilities.
+Business logic must not be tightly coupled to presentation components.
+Use reusable components, shared utilities, typed service interfaces and appropriate separation of concerns.
+________________________________________
+33. Project Structure
+Use a maintainable feature-oriented structure.
+Suggested structure:
+kora/
+├── public/
+│   ├── images/
+│   ├── logos/
+│   └── fonts/
+│
+├── src/
+│   ├── app/
+│   ├── components/
+│   │   ├── ui/
+│   │   ├── layout/
+│   │   └── shared/
+│   ├── features/
+│   │   ├── auth/
+│   │   ├── menu/
+│   │   ├── cart/
+│   │   ├── checkout/
+│   │   ├── orders/
+│   │   ├── payments/
+│   │   ├── catering/
+│   │   └── admin/
+│   ├── pages/
+│   │   ├── public/
+│   │   ├── customer/
+│   │   └── admin/
+│   ├── hooks/
+│   ├── services/
+│   ├── lib/
+│   ├── types/
+│   ├── utils/
+│   ├── constants/
+│   └── styles/
+│
+├── server/
+│   ├── routes/
+│   ├── services/
+│   ├── middleware/
+│   ├── validators/
+│   └── utils/
+│
+├── supabase/
+│   ├── migrations/
+│   └── seed.sql
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── e2e/
+│
+├── .env.example
+├── package.json
+├── tsconfig.json
+└── README.md
+The structure may be adapted to the actual runtime and framework conventions, but maintain clear separation between application features, shared components, business services and infrastructure.
+Avoid placing the entire application in one large component or file.
+________________________________________
+34. Database Architecture
+Use Supabase PostgreSQL as the primary persistent database.
+The database should support the following entities:
+•	Profiles.
+•	Roles.
+•	Categories.
+•	Products.
+•	Product variants.
+•	Add-ons.
+•	Product add-on relationships.
+•	Orders.
+•	Order items.
+•	Payments.
+•	Catering enquiries.
+•	Catering quotations.
+•	Business settings.
+•	Order status history.
+Database requirements
+•	Use UUID primary keys where appropriate.
+•	Define foreign-key relationships.
+•	Use appropriate indexes.
+•	Add created_at and updated_at timestamps where applicable.
+•	Use constraints for data integrity.
+•	Preserve order item price and product information as purchase-time snapshots.
+•	Store currency values using integer minor units or an appropriate exact numeric type, never floating-point arithmetic for financial calculations.
+•	Use database migrations.
+•	Include a reproducible seed dataset.
+Menu prices, order totals and payment records must remain consistent.
+________________________________________
+35. State Management
+Separate client state from server state.
+Client state
+Use Zustand for:
+•	Shopping cart.
+•	Selected product options.
+•	Temporary interface preferences where necessary.
+Server state
+Use TanStack Query for:
+•	Menu data.
+•	Categories.
+•	Orders.
+•	Catering enquiries.
+•	Quotations.
+•	Dashboard data.
+•	Business settings.
+Avoid duplicating the same source of truth across multiple state systems.
+Cart persistence should be implemented appropriately.
+Do not assume local storage is a secure source of truth for order prices or payment records.
+________________________________________
+36. Backend and Service Architecture
+Implement reusable backend services.
+Suggested services:
+•	AuthService.
+•	MenuService.
+•	CartValidationService.
+•	OrderService.
+•	PricingService.
+•	PaymentSimulationService.
+•	CateringService.
+•	QuotationService.
+•	AdminService.
+•	BusinessSettingsService.
+Use server-side validation for sensitive operations.
+Order processing
+Order creation should:
+1.	Validate customer information.
+2.	Retrieve current product prices.
+3.	Verify product availability.
+4.	Validate selected portions and add-ons.
+5.	Calculate subtotal.
+6.	Calculate delivery fees.
+7.	Calculate the final order total.
+8.	Determine the required payment amount.
+9.	Create the order record.
+10.	Create order item snapshots.
+11.	Record the initial payment state.
+12.	Return a unique order reference.
+The process should prevent duplicate submissions and inconsistent order records.
+Use database transactions or equivalent atomic operations where supported.
+Payment simulation
+Implement a dedicated payment simulation service.
+Support:
+•	Successful transactions.
+•	Failed transactions.
+•	Pending transactions.
+Generate unique transaction references.
+Maintain payment history.
+Do not allow a frontend action to arbitrarily mark an order as paid.
+The payment simulation must be clearly distinguished from real financial processing.
+Catering workflow
+Catering enquiries must have their own service and data lifecycle.
+Administrators should be able to prepare, update and manage quotations without interfering with normal food orders.
+________________________________________
+37. Authentication and Authorization
+Use Supabase Authentication.
+Support:
+•	Administrator login.
+•	Protected administrative routes.
+•	Role-based access control.
+•	Session management.
+•	Secure logout.
+Customers should be able to browse and complete guest checkout without creating an account.
+Authorization must be enforced beyond frontend route protection.
+Implement PostgreSQL Row Level Security policies for sensitive data.
+Public users must not be able to access administrative records or other customers' private information.
+Never expose Supabase service-role credentials or other privileged secrets in browser code.
+________________________________________
+38. API and Application Interfaces
+Use clear service interfaces and validated request/response structures.
+Organise server operations around business resources.
+Suggested operations include:
+•	Retrieve published menu.
+•	Retrieve menu categories.
+•	Retrieve individual products.
+•	Create an order.
+•	Retrieve an authorized order.
+•	Initiate a simulated payment.
+•	Retrieve payment status.
+•	Submit catering enquiry.
+•	Retrieve catering enquiries.
+•	Create quotation.
+•	Update order status.
+•	Manage products.
+•	Manage business settings.
+Use consistent response structures and meaningful HTTP status codes.
+Validate all external inputs using shared schemas where appropriate.
+Do not allow the frontend to directly modify privileged financial or administrative fields.
+________________________________________
+39. File and Image Management
+Use Supabase Storage for application images.
+Support:
+•	Food images.
+•	Category images.
+•	Catering images.
+•	Brand assets where appropriate.
+Use optimised image formats and responsive image sizing.
+Validate uploaded file types and sizes.
+Store image references in the database rather than embedding image files directly in database records.
+Preserve supplied KORA brand assets and use them consistently.
+________________________________________
+40. Security Requirements
+Implement:
+•	Server-side validation.
+•	Authentication and authorization.
+•	Row Level Security.
+•	Secure environment variable management.
+•	Safe error handling.
+•	Input sanitisation where appropriate.
+•	Database constraints.
+•	Protected administrative operations.
+•	Duplicate submission protection.
+•	Appropriate rate limiting for sensitive operations.
+•	Safe file upload handling.
+Never expose:
+•	Service-role keys.
+•	Database passwords.
+•	Private API credentials.
+•	Administrative secrets.
+Do not store actual payment credentials.
+________________________________________
+41. Error Handling and Reliability
+The application must provide meaningful feedback for:
+•	Network errors.
+•	Database errors.
+•	Authentication failures.
+•	Validation failures.
+•	Payment simulation failures.
+•	Missing records.
+•	Unavailable menu items.
+•	Invalid order transitions.
+•	Failed file uploads.
+Implement appropriate loading, success, failure and empty states.
+Avoid silent failures and fake success notifications.
+________________________________________
+42. Testing and Quality Assurance
+Use a structured testing approach.
+Unit tests
+Test:
+•	Pricing calculations.
+•	Deposit calculations.
+•	Outstanding balances.
+•	Cart operations.
+•	Validation logic.
+•	Order status transitions.
+Integration tests
+Test:
+•	Database operations.
+•	Order creation.
+•	Payment simulation.
+•	Catering enquiries.
+•	Quotation management.
+•	Authorization policies.
+End-to-end tests
+Test complete user journeys:
+1.	Browse menu.
+2.	Add meals to cart.
+3.	Checkout.
+4.	Simulate payment.
+5.	Confirm order.
+6.	Access administrative dashboard.
+7.	Process order.
+8.	Submit catering enquiry.
+9.	Create catering quotation.
+Quality requirements
+•	No critical TypeScript errors.
+•	No unresolved build errors.
+•	No broken primary navigation.
+•	No non-functional primary buttons.
+•	No major responsive layout failures.
+•	No unauthorized administrative access.
+•	No incorrect financial calculations.
+________________________________________
+43. Environment Configuration
+Use environment variables for configuration.
+Provide a .env.example file documenting required variables.
+Never commit real secrets to version control.
+Use separate configuration for local development, testing and deployment.
+Supabase credentials and server-side secrets must be handled according to their security requirements.
+________________________________________
+44. Documentation and Maintainability
+Provide a README containing:
+•	Project overview.
+•	Technology stack.
+•	Installation instructions.
+•	Development commands.
+•	Environment configuration.
+•	Database setup.
+•	Migration instructions.
+•	Seed data instructions.
+•	Testing instructions.
+•	Build instructions.
+•	Deployment considerations.
+Document important business rules and non-obvious architectural decisions.
+________________________________________
+45. Implementation Standards
+•	Use TypeScript throughout the application.
+•	Avoid unnecessary use of any.
+•	Prefer reusable, typed components.
+•	Keep business logic outside presentation components.
+•	Avoid duplicate implementations.
+•	Follow consistent naming conventions.
+•	Use clear error handling.
+•	Keep dependencies minimal.
+•	Use modular feature organisation.
+•	Preserve the approved visual design.
+•	Make the application responsive.
+•	Do not introduce unnecessary AI features.
+•	Do not implement fake functionality that only appears to work visually.
+________________________________________
+46. Deployment and Future Expansion
+The application should be structured for future deployment.
+Potential deployment options include:
+•	Google Cloud Run for compatible full-stack deployments.
+•	Vercel for a suitable frontend deployment.
+•	Supabase for managed backend services.
+The final deployment architecture must account for server-side routes, environment variables and database connectivity.
+The application should support future expansion into:
+•	Multiple restaurant branches.
+•	Location-specific delivery settings.
+•	Real payment gateway integration.
+•	Customer accounts.
+•	Kitchen operations.
+•	Delivery management.
+Do not implement multi-branch complexity prematurely.
+________________________________________
+47. Final Engineering Acceptance Criteria
+The application should not be considered complete merely because it renders the supplied designs.
+It must:
+1.	Have a maintainable application structure.
+2.	Use the specified technology stack.
+3.	Have a persistent database.
+4.	Have working authentication and authorization.
+5.	Have functional customer ordering workflows.
+6.	Have working administrative operations.
+7.	Have functioning catering enquiry management.
+8.	Implement accurate financial calculations.
+9.	Implement simulated payment processing.
+10.	Protect private data.
+11.	Handle failures appropriately.
+12.	Pass relevant tests.
+13.	Be responsive across supported screen sizes.
+14.	Include setup and technical documentation.
+End of Technical Architecture & Implementation Specification.
+
+

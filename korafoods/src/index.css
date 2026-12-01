@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  /* KORA Brand Palette */
+  --color-deep-forest-green: #243b30;
+  --color-warm-terracotta: #d18b50;
+  --color-soft-cream: #f3ebdd;
+  --color-charcoal: #292722;
+  --color-muted-gold: #b9a16a;
+  --color-on-warm-terracotta: #2f1500;
+  --color-on-muted-gold: #251a00;
+
+  /* Semantic & Surface Tokens */
+  --color-primary: #243b30;
+  --color-on-primary: #f3ebdd;
+  --color-primary-container: #cee9d9;
+  --color-on-primary-container: #082016;
+
+  --color-secondary: #8a501a;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ffede3;
+  --color-on-secondary-container: #2f1500;
+
+  --color-tertiary: #705c2c;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #fbe0a3;
+  --color-on-tertiary-container: #251a00;
+
+  --color-success: #1e352a;
+  --color-on-success: #ffffff;
+  --color-success-container: #cee9d9;
+  --color-on-success-container: #082016;
+
+  --color-warning: #8a501a;
+  --color-on-warning: #ffffff;
+  --color-warning-container: #ffede3;
+  --color-on-warning-container: #2f1500;
+
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad5;
+  --color-on-error-container: #410002;
+
+  --color-surface: #f3ebdd;
+  --color-surface-dim: #e7e2da;
+  --color-surface-bright: #fffbff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8f0e2;
+  --color-surface-container: #e9e2d4;
+  --color-surface-container-high: #e7e2da;
+  --color-surface-container-highest: #cdc6b8;
+
+  --color-on-surface: #292722;
+  --color-on-surface-variant: #494641;
+  --color-outline: #7a7770;
+  --color-outline-variant: #cbc6be;
+
+  /* Typography */
+  --font-display: "Faustina", Georgia, serif;
+  --font-headline: "Faustina", Georgia, serif;
+  --font-title: "Poppins", system-ui, sans-serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-label: "Poppins", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

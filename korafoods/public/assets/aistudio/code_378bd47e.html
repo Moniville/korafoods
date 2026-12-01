@@ -1,0 +1,187 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catering Enquiry — KORA Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-green': '#243B30',
+        'warm-terracotta': '#D18B50',
+        'soft-cream': '#F3EBDD',
+        'charcoal': '#292722',
+        'muted-gold': '#B9A16A',
+        'on-warm-terracotta': '#2F1500',
+        'on-muted-gold': '#251A00',
+        'success': '#1E352A',
+        'on-success': '#FFFFFF',
+        'success-container': '#CEE9D9',
+        'on-success-container': '#082016',
+        'warning': '#8A501A',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#2F1500',
+        'primary': '#243B30',
+        'on-primary': '#F3EBDD',
+        'primary-container': '#CEE9D9',
+        'on-primary-container': '#082016',
+        'secondary': '#8A501A',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#2F1500',
+        'tertiary': '#705C2C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FBE0A3',
+        'on-tertiary-container': '#251A00',
+        'surface': '#F3EBDD',
+        'surface-dim': '#E7E2DA',
+        'surface-bright': '#FFFBFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8F0E2',
+        'surface-container': '#E9E2D4',
+        'surface-container-high': '#E7E2DA',
+        'surface-container-highest': '#CDC6B8',
+        'on-surface': '#292722',
+        'on-surface-variant': '#494641',
+        'outline': '#7A7770',
+        'outline-variant': '#CBC6BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD5',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Faustina"', 'sans-serif'],
+        'headline': ['"Faustina"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Faustina:wght@500;600;700&amp;family=Poppins:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="px-4 h-16 flex items-center justify-between gap-3">
+        <a href="#catering" aria-label="Back to Catering" class="inline-flex items-center justify-center w-11 h-11 rounded-full text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Catering Enquiry</span>
+        <span class="w-11" aria-hidden="true"></span>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-5 px-4 py-5">
+      <div class="flex flex-col gap-1">
+        <h1 data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-on-surface">Request a Quotation</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Share your event details and our Port Harcourt kitchen team will respond within 24 hours.</p>
+      </div>
+
+      <form class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-4">
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Full name</span>
+          <input type="text" value="Ngozi Eze" class="w-full min-h-[44px] px-3 py-2 bg-surface-container-lowest text-body-lg text-on-surface border border-outline-variant rounded">
+        </label>
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Phone number</span>
+          <input type="tel" value="0809 234 5678" class="w-full min-h-[44px] px-3 py-2 bg-surface-container-lowest text-body-lg text-on-surface border border-outline-variant rounded">
+        </label>
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Event type</span>
+          <select class="w-full min-h-[44px] px-3 py-2 bg-surface-container-lowest text-body-md text-on-surface border border-outline-variant rounded">
+            <option>Corporate Catering</option>
+            <option>Celebration Catering</option>
+            <option>Wedding &amp; Large Event</option>
+            <option>Private Dining</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Estimated guest count</span>
+          <select class="w-full min-h-[44px] px-3 py-2 bg-surface-container-lowest text-body-md text-on-surface border border-outline-variant rounded">
+            <option>Intimate (10–25 guests)</option>
+            <option selected>Gathering (26–75 guests)</option>
+            <option>Grand Event (76–150+ guests)</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Event date &amp; location</span>
+          <input type="text" value="12 Dec 2026 · Old GRA, Port Harcourt" class="w-full min-h-[44px] px-3 py-2 bg-surface-container-lowest text-body-lg text-on-surface border border-outline-variant rounded">
+        </label>
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Preferred dishes &amp; notes</span>
+          <textarea rows="3" placeholder="Jollof rice, small chops, grilled chicken, zobo..." class="w-full p-3 bg-surface-container-lowest text-body-md text-on-surface border border-outline-variant rounded"></textarea>
+        </label>
+      </form>
+    </main>
+
+    <div class="mt-auto bg-surface-container-lowest border-t border-outline-variant px-4 py-3">
+      <button type="button" class="w-full min-h-[48px] px-5 py-3 bg-primary text-on-primary rounded font-label flex items-center justify-center">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Submit Catering Enquiry</span>
+      </button>
+    </div>
+
+  </div>
+
+
+</body></html>

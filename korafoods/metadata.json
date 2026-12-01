@@ -1,0 +1,6 @@
+{
+  "name": "KORA — Contemporary African Restaurant & Catering",
+  "description": "A taste of Africa. A place for everyone. Online food ordering, catering enquiries, and restaurant operations platform for KORA in Port Harcourt, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

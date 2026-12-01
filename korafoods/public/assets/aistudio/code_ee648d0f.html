@@ -1,0 +1,297 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KORA — Mobile Homepage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-green': '#243B30',
+        'warm-terracotta': '#D18B50',
+        'soft-cream': '#F3EBDD',
+        'charcoal': '#292722',
+        'muted-gold': '#B9A16A',
+        'on-warm-terracotta': '#2F1500',
+        'on-muted-gold': '#251A00',
+        'success': '#1E352A',
+        'on-success': '#FFFFFF',
+        'success-container': '#CEE9D9',
+        'on-success-container': '#082016',
+        'warning': '#8A501A',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#2F1500',
+        'primary': '#243B30',
+        'on-primary': '#F3EBDD',
+        'primary-container': '#CEE9D9',
+        'on-primary-container': '#082016',
+        'secondary': '#8A501A',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#2F1500',
+        'tertiary': '#705C2C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FBE0A3',
+        'on-tertiary-container': '#251A00',
+        'surface': '#F3EBDD',
+        'surface-dim': '#E7E2DA',
+        'surface-bright': '#FFFBFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8F0E2',
+        'surface-container': '#E9E2D4',
+        'surface-container-high': '#E7E2DA',
+        'surface-container-highest': '#CDC6B8',
+        'on-surface': '#292722',
+        'on-surface-variant': '#494641',
+        'outline': '#7A7770',
+        'outline-variant': '#CBC6BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD5',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Faustina"', 'sans-serif'],
+        'headline': ['"Faustina"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Faustina:wght@500;600;700&amp;family=Poppins:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="px-4 h-16 flex items-center justify-between gap-3">
+        <button type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+        </button>
+
+        <a href="#top" class="focus-visible:outline-none">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tracking-tight">KORA</span>
+        </a>
+
+        <button type="button" aria-label="Open cart with 2 items" class="inline-flex items-center gap-1.5 min-h-[44px] px-3 py-1.5 bg-surface-container-lowest border border-outline-variant rounded-full">
+          <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">shopping_bag</span>
+          <span id="mobile-cart-count" data-design-text-token="label-sm" class="font-mono text-label-sm text-primary tabular-nums">2</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col gap-10 pb-24">
+
+      <!-- Mobile Hero -->
+      <section class="px-4 pt-6 flex flex-col gap-5">
+        <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-surface-container-low border border-outline-variant">
+          <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Port Harcourt · Open till 10:00 PM</span>
+        </div>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">A taste of Africa. A place for everyone.</h1>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Good food brings us together. Fresh Nigerian meals for everyday ordering and thoughtful catering across Port Harcourt.</p>
+
+        <div class="grid grid-cols-2 gap-3">
+          <a href="#mobile-menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-4 py-2.5 bg-primary text-on-primary rounded font-label text-center whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Menu</span>
+          </a>
+
+          <a href="#mobile-catering" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[44px] px-4 py-2.5 bg-warm-terracotta text-on-warm-terracotta rounded font-label text-center whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Book Catering</span>
+          </a>
+        </div>
+
+        <figure class="rounded-md overflow-hidden border border-outline-variant bg-surface-container-lowest mt-1">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvPG68ZcQcN-HcRpDOVBQihF-JT5ZImyWTKirZ5ocUb6V6pwQmxA0NeCNIGmWq1CfnK3_umkskVnm7qtM6SoQZxcOHuUHep2BbN92d_k2qoy4TRVk0Un9NLbJgqQ_Gl_AHZgavZfXIIhjxYr9a7-mY3us8I1pqEKd7lJc5-k5reJH4_ZmEbQ0K9UuLRGdFeZXy-gK9arCed4RnNFSzBtIg9TqG4NmZGYrCJlFCVXumuWRI78p05mwmx_HxWg" alt="KORA smoky Nigerian jollof rice with charred chicken and plantain" class="w-full aspect-[4/3] object-cover">
+          <figcaption class="px-4 py-3 flex items-center justify-between">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">KORA Signature Bowl</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">₦6,500</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Horizontal Scrollable Category Pills -->
+      <section class="flex flex-col gap-3">
+        <div class="px-4 flex items-baseline justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Menu Categories</h2>
+          <a href="#mobile-menu" data-design-text-token="label-sm" class="font-label text-label-sm text-primary">24 dishes</a>
+        </div>
+        <div class="px-4 flex items-center gap-2.5 overflow-x-auto pb-1">
+          <button type="button" class="shrink-0 px-4 py-2 min-h-[44px] rounded-full bg-primary text-on-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">All</span>
+          </button>
+          <button type="button" class="shrink-0 px-4 py-2 min-h-[44px] rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Rice &amp; Grains</span>
+          </button>
+          <button type="button" class="shrink-0 px-4 py-2 min-h-[44px] rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Soups &amp; Swallows</span>
+          </button>
+          <button type="button" class="shrink-0 px-4 py-2 min-h-[44px] rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Small Chops</span>
+          </button>
+          <button type="button" class="shrink-0 px-4 py-2 min-h-[44px] rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Grills</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Signature Dishes Stack -->
+      <section id="mobile-menu" class="px-4 flex flex-col gap-4">
+        <h2 data-design-text-token="display-md-mobile" class="font-headline text-display-md-mobile text-on-surface">Signature Selections</h2>
+
+        <!-- Dish 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col">
+          <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEUwA4mtjiDjuebs3Q00wA_EdqxP-DJjjoIpc_Rfzq4hr6nuGvFZ-MqChJFqyK68Bw4PCm3Zfe1u_LlE771lnQnAX9b1W2WlObg-h1Cczmu5FF4l02PbZ8QnOeotazBF1i70hcBgJOtfi_QOnlAf8VQHARnH9xl_S1ACRYoui65rdCFf8b86E7MKres8Ej98pQM7E6k8nwHkxCtgtjtbbGlQ0kMpG7B3FgOw8X0QNeAXRtVu-fO69Z5ts7u6o" alt="The Heritage Plate Ofada rice and ayamase" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-warm-terracotta text-on-warm-terracotta">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Signature</span>
+            </span>
+          </div>
+          <div class="p-4 flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">The Heritage Plate</h3>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums shrink-0">₦8,200</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Ofada rice, ayamase green pepper sauce, assorted beef, and boiled egg.</p>
+            <div class="flex items-center justify-between pt-3 border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Regular · Large · Family</span>
+              <button type="button" onclick="addMobileCart()" class="inline-flex items-center gap-1.5 px-4 py-2 min-h-[44px] bg-primary text-on-primary rounded font-label">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Add</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Dish 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col">
+          <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpIk2KY9KgkQksIR6MrCQkPm4LVJR3KCB1n-bgC5qFqXblGxyrUeu9ht8iGm4JCQHTNrDxCPhf7SQVaBqZXk7Iwz62WJ8TRuvqtAYmsIGrVAJFIGd4Vzp0PbfGviKX4CWqw1CFdBAXQcmec8zU0HYf2QVVjMzoMMH6C8IG1bQ37AhQ1fnIqqhOXCpcR-7huVNEb2xksITZ82rGNUA-m3F8EFOP-ebu3tPet-iqOmgEZhXU4KIBJwimsSKHBXbN" alt="Coastal Delight seafood coconut rice and grilled tilapia" class="w-full h-full object-cover">
+          </div>
+          <div class="p-4 flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Coastal Delight</h3>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums shrink-0">₦9,500</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Coconut rice with flame-grilled tilapia, spiced prawns, and plantain.</p>
+            <div class="flex items-center justify-between pt-3 border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Regular · Large</span>
+              <button type="button" onclick="addMobileCart()" class="inline-flex items-center gap-1.5 px-4 py-2 min-h-[44px] bg-primary text-on-primary rounded font-label">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Add</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Mobile Catering Contrast Band -->
+      <section id="mobile-catering" class="bg-primary text-on-primary px-4 py-10 flex flex-col gap-5">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-tertiary-container">Catering Services</span>
+        <h2 data-design-text-token="display-md-mobile" class="font-headline text-display-md-mobile text-on-primary text-balance">African catering for corporate &amp; private events.</h2>
+        <div class="rounded-md overflow-hidden border border-muted-gold">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7BtzDpZ61zPvgV4chElhW6D-6__8RGuaixvTZUAZhAJ-0L3XDjLewDZH4X7XiqwzWLFQLzbm-JCAsOXIuy9NAVkfdvrKDFtHwk3OVMVhHNaYMoUU3AXIQtTZ0xFPK_nmdmHCBdFqvCTiJ82OdKLe25XIChcld-HUUdDwEllmMlfd7rgmfKwBeu6SthHjmyD0T-uwZcWGv6jcbxOPG32xFqJB7eId_Ayewc6o5Q1MyJ9aKZrXmjOLn" alt="KORA catering spread" class="w-full aspect-[16/9] object-cover">
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary opacity-90">Tailored packages for 10–25, 26–75, and 76–150+ guests across Port Harcourt.</p>
+        <a href="#catering-enquiry" class="inline-flex items-center justify-center min-h-[44px] px-6 py-2.5 bg-warm-terracotta text-on-warm-terracotta rounded font-label text-center">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Request Catering Quote</span>
+        </a>
+      </section>
+
+      <!-- Mobile Location & WhatsApp -->
+      <section class="px-4 flex flex-col gap-3">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Visit KORA Port Harcourt</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">14 Tombia Extension, GRA Phase 2 · Open daily 10:00 AM – 10:00 PM</p>
+        <a href="#whatsapp" class="inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 bg-surface-container-lowest text-primary border border-primary rounded font-label">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Chat on WhatsApp</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Bottom Cart Summary Bar -->
+    <div class="mt-auto bg-surface-container-lowest border-t border-outline-variant px-4 py-3">
+      <button type="button" class="w-full min-h-[48px] px-5 py-3 bg-primary text-on-primary rounded flex items-center justify-between">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">View Cart (<span id="sticky-cart-count">2</span> items)</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">₦14,700</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    let mobileCount = 2;
+    function addMobileCart() {
+      mobileCount += 1;
+      const topBadge = document.getElementById('mobile-cart-count');
+      const stickyBadge = document.getElementById('sticky-cart-count');
+      if (topBadge) topBadge.textContent = String(mobileCount);
+      if (stickyBadge) stickyBadge.textContent = String(mobileCount);
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Status — KORA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-green': '#243B30',
+        'warm-terracotta': '#D18B50',
+        'soft-cream': '#F3EBDD',
+        'charcoal': '#292722',
+        'muted-gold': '#B9A16A',
+        'on-warm-terracotta': '#2F1500',
+        'on-muted-gold': '#251A00',
+        'success': '#1E352A',
+        'on-success': '#FFFFFF',
+        'success-container': '#CEE9D9',
+        'on-success-container': '#082016',
+        'warning': '#8A501A',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#2F1500',
+        'primary': '#243B30',
+        'on-primary': '#F3EBDD',
+        'primary-container': '#CEE9D9',
+        'on-primary-container': '#082016',
+        'secondary': '#8A501A',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#2F1500',
+        'tertiary': '#705C2C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FBE0A3',
+        'on-tertiary-container': '#251A00',
+        'surface': '#F3EBDD',
+        'surface-dim': '#E7E2DA',
+        'surface-bright': '#FFFBFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8F0E2',
+        'surface-container': '#E9E2D4',
+        'surface-container-high': '#E7E2DA',
+        'surface-container-highest': '#CDC6B8',
+        'on-surface': '#292722',
+        'on-surface-variant': '#494641',
+        'outline': '#7A7770',
+        'outline-variant': '#CBC6BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD5',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Faustina"', 'sans-serif'],
+        'headline': ['"Faustina"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Faustina:wght@500;600;700&amp;family=Poppins:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between gap-6">
+        <a href="#top" class="flex items-center gap-3 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary tracking-tight">KORA</span>
+        </a>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="#menu" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary whitespace-nowrap">Menu</a>
+          <a href="#catering" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary whitespace-nowrap">Catering</a>
+          <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary whitespace-nowrap">About KORA</a>
+          <a href="#track-order" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-primary border-b-2 border-primary pb-1 whitespace-nowrap">Track Order</a>
+          <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-primary whitespace-nowrap">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3 shrink-0">
+          <button type="button" aria-label="Open shopping cart with 2 items" class="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 bg-surface-container-lowest text-on-surface border border-outline-variant rounded hover:border-primary">
+            <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Cart</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-primary text-on-primary font-mono tabular-nums">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm">2</span>
+            </span>
+          </button>
+          <a href="#menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-6 py-2.5 bg-primary text-on-primary rounded font-label whitespace-nowrap hover:bg-success">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Order Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 max-w-5xl mx-auto w-full px-6 lg:px-12 py-10 flex flex-col gap-8">
+
+      <!-- Lookup Bar -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col gap-4">
+        <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-surface">Track Your Order</h1>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+          <label class="md:col-span-5 flex flex-col gap-1.5">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Order reference</span>
+            <input type="text" value="KORA-2026-0418" class="w-full min-h-[44px] px-3.5 py-2 bg-surface-container-lowest font-mono text-body-lg text-on-surface border border-outline-variant rounded">
+          </label>
+          <label class="md:col-span-4 flex flex-col gap-1.5">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Phone verification</span>
+            <input type="tel" value="0803 456 7890" class="w-full min-h-[44px] px-3.5 py-2 bg-surface-container-lowest text-body-lg text-on-surface border border-outline-variant rounded">
+          </label>
+          <div class="md:col-span-3">
+            <button type="button" class="w-full min-h-[44px] px-5 py-2.5 bg-primary text-on-primary rounded font-label hover:bg-success">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Find Order</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Active Order Status Card -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-6 lg:p-8 flex flex-col gap-8">
+        <div class="flex flex-wrap items-start justify-between gap-4 border-b border-outline-variant pb-5">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Order Reference</span>
+            <h2 data-design-text-token="headline-lg" class="font-mono text-headline-lg text-primary tabular-nums">KORA-2026-0418</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Estimated delivery: Today · 35–45 mins to GRA Phase 2, Port Harcourt</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-warning-container text-on-warning-container">
+              <span class="w-2 h-2 rounded-full bg-warning" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Preparing</span>
+            </span>
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Partially Paid (50% Deposit)</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- 5-Step Lifecycle Tracker -->
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+          <div class="p-3.5 rounded bg-success-container text-on-success-container flex flex-col gap-1">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pending</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">12:14 PM</span>
+          </div>
+          <div class="p-3.5 rounded bg-success-container text-on-success-container flex flex-col gap-1">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Confirmed</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">12:16 PM</span>
+          </div>
+          <div class="p-3.5 rounded border-2 border-warning bg-warning-container text-on-warning-container flex flex-col gap-1">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">skillet</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Preparing</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">In kitchen now</span>
+          </div>
+          <div class="p-3.5 rounded bg-surface-container-low text-on-surface-variant flex flex-col gap-1">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Out for Delivery</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Up next</span>
+          </div>
+          <div class="p-3.5 rounded bg-surface-container-low text-on-surface-variant flex flex-col gap-1">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Delivered</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Pending</span>
+          </div>
+        </div>
+
+        <!-- Order & Payment Summary -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t border-outline-variant">
+          <div class="flex flex-col gap-2">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Items Ordered</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">1× KORA Signature Jollof (Regular + Plantain) — ₦7,700</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">1× The Heritage Plate (Regular) — ₦8,200</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Delivery (GRA Phase 2) — ₦1,500</p>
+          </div>
+          <div class="bg-surface-container-low border border-outline-variant rounded p-4 flex flex-col gap-2">
+            <div class="flex justify-between">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Total Order Amount</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">₦17,400</span>
+            </div>
+            <div class="flex justify-between">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-success">Paid Upfront (Simulated)</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-success tabular-nums">₦8,700</span>
+            </div>
+            <div class="flex justify-between pt-2 border-t border-outline-variant">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Balance Due on Delivery</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">₦8,700</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-outline-variant">
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Need to update delivery instructions?</p>
+          <a href="#whatsapp" class="inline-flex items-center gap-2 min-h-[44px] px-5 py-2.5 bg-primary text-on-primary rounded font-label hover:bg-success">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Share Order on WhatsApp</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+
+</body></html>

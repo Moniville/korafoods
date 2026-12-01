@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart &amp; Checkout — KORA Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-green': '#243B30',
+        'warm-terracotta': '#D18B50',
+        'soft-cream': '#F3EBDD',
+        'charcoal': '#292722',
+        'muted-gold': '#B9A16A',
+        'on-warm-terracotta': '#2F1500',
+        'on-muted-gold': '#251A00',
+        'success': '#1E352A',
+        'on-success': '#FFFFFF',
+        'success-container': '#CEE9D9',
+        'on-success-container': '#082016',
+        'warning': '#8A501A',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#2F1500',
+        'primary': '#243B30',
+        'on-primary': '#F3EBDD',
+        'primary-container': '#CEE9D9',
+        'on-primary-container': '#082016',
+        'secondary': '#8A501A',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#2F1500',
+        'tertiary': '#705C2C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FBE0A3',
+        'on-tertiary-container': '#251A00',
+        'surface': '#F3EBDD',
+        'surface-dim': '#E7E2DA',
+        'surface-bright': '#FFFBFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8F0E2',
+        'surface-container': '#E9E2D4',
+        'surface-container-high': '#E7E2DA',
+        'surface-container-highest': '#CDC6B8',
+        'on-surface': '#292722',
+        'on-surface-variant': '#494641',
+        'outline': '#7A7770',
+        'outline-variant': '#CBC6BE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD5',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Faustina"', 'sans-serif'],
+        'headline': ['"Faustina"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Faustina:wght@500;600;700&amp;family=Poppins:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Contextual Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="px-4 h-16 flex items-center justify-between gap-3">
+        <a href="#menu" aria-label="Back to Menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cart &amp; Checkout</span>
+        <span class="w-11" aria-hidden="true"></span>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-5 px-4 py-5">
+      <!-- Simulated Notice -->
+      <div class="px-3.5 py-2.5 rounded bg-surface-container-low border border-outline-variant flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">verified_user</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Simulated prototype checkout · No real payment</span>
+      </div>
+
+      <!-- Cart Items -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-3">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Your Meals (2)</h2>
+        <div class="flex items-center justify-between gap-3 py-2 border-b border-outline-variant">
+          <div>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">1× KORA Signature Jollof</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Regular · Extra Plantain</p>
+          </div>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">₦7,700</span>
+        </div>
+        <div class="flex items-center justify-between gap-3 py-1">
+          <div>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">1× The Heritage Plate</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Regular</p>
+          </div>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">₦8,200</span>
+        </div>
+      </section>
+
+      <!-- Fulfilment -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-3">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Fulfilment</h2>
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" class="min-h-[44px] px-3 py-2 rounded border-2 border-primary bg-primary-container text-on-primary-container">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Delivery (₦1,500)</span>
+          </button>
+          <button type="button" class="min-h-[44px] px-3 py-2 rounded border border-outline-variant text-on-surface">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pickup (Free)</span>
+          </button>
+        </div>
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Full name</span>
+          <input type="text" value="Chinedu Okafor" class="w-full min-h-[44px] px-3 py-2 bg-surface-container-lowest text-body-lg text-on-surface border border-outline-variant rounded">
+        </label>
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Phone number</span>
+          <input type="tel" inputmode="numeric" value="0803 456 7890" class="w-full min-h-[44px] px-3 py-2 bg-surface-container-lowest text-body-lg text-on-surface border border-outline-variant rounded">
+        </label>
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Delivery address</span>
+          <input type="text" value="22 Woji Road, GRA Phase 2, Port Harcourt" class="w-full min-h-[44px] px-3 py-2 bg-surface-container-lowest text-body-lg text-on-surface border border-outline-variant rounded">
+        </label>
+      </section>
+
+      <!-- Payment Option -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-2.5">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Payment Option</h2>
+        <label class="flex items-center justify-between p-3 rounded border-2 border-primary bg-primary-container text-on-primary-container">
+          <span class="flex items-center gap-2.5">
+            <input type="radio" name="mpay" checked class="text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">50% Deposit Upfront</span>
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">₦8,700</span>
+        </label>
+        <label class="flex items-center justify-between p-3 rounded border border-outline-variant">
+          <span class="flex items-center gap-2.5">
+            <input type="radio" name="mpay" class="text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Full Payment (100%)</span>
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">₦17,400</span>
+        </label>
+        <label class="flex items-center justify-between p-3 rounded border border-outline-variant">
+          <span class="flex items-center gap-2.5">
+            <input type="radio" name="mpay" class="text-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pay on Delivery</span>
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">₦0 now</span>
+        </label>
+      </section>
+
+      <!-- Totals -->
+      <section class="bg-surface-container-low border border-outline-variant rounded-md p-4 flex flex-col gap-2">
+        <div class="flex justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Total (incl. ₦1,500 delivery)</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">₦17,400</span>
+        </div>
+        <div class="flex justify-between">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Due upfront</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">₦8,700</span>
+        </div>
+        <div class="flex justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Balance on delivery</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">₦8,700</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Place Order Bar -->
+    <div class="mt-auto bg-surface-container-lowest border-t border-outline-variant px-4 py-3">
+      <button type="button" class="w-full min-h-[48px] px-5 py-3 bg-primary text-on-primary rounded flex items-center justify-between">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Place Simulated Order</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">₦8,700</span>
+      </button>
+    </div>
+
+  </div>
+
+
+</body></html>
